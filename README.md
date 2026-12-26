@@ -159,6 +159,7 @@ Data & AI Engineer working across platform engineering and Python backend develo
 <a href="https://credentials.databricks.com/8a462498-9dec-4a83-a851-78501d4a80a6" target="_blank"><img alt="Databricks Certified Machine Learning Professional" title="Databricks Certified Machine Learning Professional" src="https://github.com/Karimangfn/Karimangfn/blob/main/Images/Databricks-Machine-Learning-Professional.png" height="100"/></a> 
 <a href="https://learn.microsoft.com/pt-br/users/karimangomes-9020/credentials/certification/azure-fundamentals?tab=credentials-tab" target="_blank"><img alt="Microsoft Certified: Azure Fundamentals (AZ-900)" title="Microsoft Certified: Azure Fundamentals (AZ-900)" src="https://github.com/Karimangfn/Karimangfn/blob/main/Images/Microsoft-az-900.svg" height="100"/></a> 
 <a href="https://learn.microsoft.com/pt-br/users/karimangomes-9020/credentials/certification/azure-data-fundamentals?tab=credentials-tab" target="_blank"><img alt="Microsoft Certified: Azure Data Fundamentals (DP-900)" title="Microsoft Certified: Azure Data Fundamentals (DP-900)" src="https://github.com/Karimangfn/Karimangfn/blob/main/Images/Microsoft-dp-900.png" height="100"/></a>
+<a href="https://www.credly.com/badges/eed057c1-96ef-4032-b039-028698a110e5" target="_blank"><img alt="AWS Cloud Practitioner" title="AWS Cloud Practitioner" src="https://github.com/Karimangfn/Karimangfn/blob/main/Images/aws-cloud-practitioner.png" height="100"/></a>
 
 ---
 
